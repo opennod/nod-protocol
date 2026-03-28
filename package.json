@@ -1,0 +1,33 @@
+{
+  "name": "nod-validate",
+  "version": "1.0.0",
+  "description": "Validator CLI for NOD Protocol manifests",
+  "type": "module",
+  "bin": {
+    "nod-validate": "./src/cli.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "node --test src/*.test.js",
+    "validate": "node src/cli.js"
+  },
+  "keywords": [
+    "nod",
+    "nod-protocol",
+    "validator",
+    "ai-agents",
+    "aeo",
+    "schema-validation"
+  ],
+  "author": "OpenNOD <hello@opennod.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nod-protocol/nod-tools.git"
+  },
+  "homepage": "https://opennod.ai",
+  "dependencies": {
+    "ajv": "^8.18.0",
+    "ajv-formats": "^3.0.1"
+  }
+}
